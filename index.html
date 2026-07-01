@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Frontend Mentor | Hotel booking confirmation page</title>
+  </head>
+  <body>
+    <!-- ===== Mobile top bar (hidden on desktop) ===== -->
+    <header class="topbar">
+      <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <img src="./assets/images/icon-menu.svg" alt="" aria-hidden="true" />
+      </button>
+    </header>
+
+    <!-- Overlay backdrop for mobile menu -->
+    <div class="backdrop" data-menu-close></div>
+
+    <div class="layout">
+      <!-- ===== Sidebar starts ===== -->
+      <aside class="sidebar" id="sidebar">
+        <button class="icon-btn sidebar__close" type="button" data-menu-close aria-label="Close navigation menu">
+          <img src="./assets/images/icon-close.svg" alt="" aria-hidden="true" />
+        </button>
+
+        <div class="sidebar__inner">
+          <!-- Brand -->
+          <div class="sidebar__brand">
+            <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+          </div>
+
+          <!-- Guest navigation -->
+          <nav class="sidebar__nav" aria-label="Guest navigation">
+            <ul class="nav">
+              <li>
+                <a class="nav__link is-active" href="#" aria-current="page">
+                  <img class="nav__icon" src="./assets/images/icon-bed.svg" alt="" aria-hidden="true" />
+                  <span>Your stay</span>
+                  <span class="nav__badge">1</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="#">
+                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
+                  <span>The house</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="#">
+                  <img class="nav__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+                  <span>Around town</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="#">
+                  <img class="nav__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
+                  <span>Breakfast</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="#">
+                  <img class="nav__icon" src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+                  <span>Messages</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Local weather -->
+          <section class="weather" aria-label="Local weather">
+            <div class="weather__head">
+              <img class="weather__icon" src="./assets/images/icon-weather.svg" alt="" aria-hidden="true" />
+              <div class="weather__text">
+                <span class="weather__label">Today in Cassis</span>
+                <span class="weather__temp">27°</span>
+              </div>
+            </div>
+            <p class="weather__desc">Sunny · light breeze</p>
+          </section>
+
+          <!-- Decorative brand illustration -->
+          <div class="sidebar__art" aria-hidden="true">
+            <img src="./assets/images/illustration-sun.svg" alt="" />
+          </div>
+
+          <!-- Sidebar footer -->
+          <footer class="sidebar__foot">
+            <p class="sidebar__est">Est. 1987</p>
+            <p class="sidebar__addr">
+              <img src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+              <span>Maison Soleil · 12 Rue des Oliviers · Cassis</span>
+            </p>
+            <p class="sidebar__copy">© 2026 Maison Soleil</p>
+          </footer>
+        </div>
+      </aside>
+      <!-- ===== Sidebar ends ===== -->
+
+      <!-- ===== Main content starts ===== -->
+      <main class="main">
+        <header class="main__header">
+          <p class="eyebrow">
+            <img src="./assets/images/icon-sparkle.svg" alt="" aria-hidden="true" />
+            Booking · Confirmed
+          </p>
+          <h1 class="main__title">Bienvenue, Lucia.</h1>
+
+          <div class="actions">
+            <button class="btn btn--solid" type="button" data-print>
+              Print receipt
+            </button>
+            <button class="btn btn--ghost" type="button" data-calendar>
+              Add to calendar
+            </button>
+          </div>
+        </header>
+
+        <!-- ===== Booking cards start ===== -->
+        <section class="cards" aria-label="Booking details">
+          <!-- Note from host card (overlaps the receipt) -->
+          <article class="card card--note">
+            <p class="card__eyebrow card__eyebrow--light">Welcome</p>
+            <h2 class="note__title">A note from your host, Margaux.</h2>
+            <p class="note__body">
+              We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
+            </p>
+            <p class="note__room">
+              <span class="note__room-label">Room</span>
+              <span class="note__room-value">La Garrigue</span>
+            </p>
+          </article>
+
+          <!-- Receipt card -->
+          <article class="card card--receipt">
+            <header class="receipt__head">
+              <div class="receipt__title">
+                <h2 class="receipt__heading">Receipt</h2>
+              </div>
+              <div class="receipt__codes">
+                <span class="receipt__code">№ MS-2026</span>
+                <span class="receipt__code">0421-AH</span>
+              </div>
+            </header>
+
+            <div class="receipt__divider" role="presentation"></div>
+
+            <p class="receipt__section-label">Your stay</p>
+
+            <div class="receipt__dates">
+              <div class="receipt__date">
+                <span class="receipt__date-label">Check in</span>
+                <span class="receipt__date-day">25 Apr</span>
+                <span class="receipt__date-time">Saturday · 15:00</span>
+              </div>
+              <div class="receipt__date">
+                <span class="receipt__date-label">Check out</span>
+                <span class="receipt__date-day">29 Apr</span>
+                <span class="receipt__date-time">Wednesday · 11:00</span>
+              </div>
+            </div>
+
+            <div class="receipt__divider" role="presentation"></div>
+
+            <ul class="receipt__lines">
+              <li class="receipt__line">
+                <span class="receipt__line-name">Room · La Garrigue · 4 nights</span>
+                <span class="receipt__line-price">€ 620.00</span>
+              </li>
+              <li class="receipt__line">
+                <span class="receipt__line-name">Breakfast · 2 guests</span>
+                <span class="receipt__line-price">€ 96.00</span>
+              </li>
+              <li class="receipt__line">
+                <span class="receipt__line-name">Tourist tax</span>
+                <span class="receipt__line-price">€ 14.40</span>
+              </li>
+            </ul>
+
+            <div class="receipt__divider" role="presentation"></div>
+
+            <div class="receipt__total">
+              <span class="receipt__total-label">Total paid</span>
+              <span class="receipt__total-value">€ 730.40</span>
+            </div>
+
+            <p class="receipt__paid">
+              <span class="receipt__dot" aria-hidden="true"></span>
+              Paid · Wise · GBP
+            </p>
+
+            <div class="receipt__barcode">
+              <img src="./assets/images/icon-barcode.svg" alt="Booking barcode" />
+              <span class="receipt__barcode-code">0421-AH</span>
+            </div>
+          </article>
+
+          <p class="cards__hint">Hover the cards to fan them out</p>
+        </section>
+        <!-- ===== Booking cards end ===== -->
+
+        <!-- ===== Guest info row starts ===== -->
+        <section class="info" aria-label="Arrival, Wi-Fi and breakfast details">
+          <!-- Arrival -->
+          <article class="tile tile--arrival">
+            <header class="tile__head">
+              <span class="tile__num">01</span>
+              <img class="tile__icon" src="./assets/images/icon-key.svg" alt="" aria-hidden="true" />
+            </header>
+            <h3 class="tile__title">Arrival</h3>
+            <p class="tile__sub">Check-in from 15:00</p>
+            <p class="tile__emph">Sat, 25 April</p>
+            <p class="tile__body">
+              Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
+            </p>
+          </article>
+
+          <!-- Wifi -->
+          <article class="tile tile--wifi">
+            <header class="tile__head">
+              <span class="tile__num">02</span>
+              <img class="tile__icon" src="./assets/images/icon-wifi.svg" alt="" aria-hidden="true" />
+            </header>
+            <h3 class="tile__title">Wifi</h3>
+            <p class="tile__sub">Le Soleil · Guest</p>
+            <p class="tile__emph">Password below</p>
+
+            <dl class="wifi">
+              <div class="wifi__row">
+                <dt>Network</dt>
+                <dd>Le Soleil · Guest</dd>
+              </div>
+              <div class="wifi__row">
+                <dt>Password</dt>
+                <dd class="wifi__pass" id="wifi-password">soleil-2026</dd>
+              </div>
+            </dl>
+
+            <button class="copy-btn" type="button" data-copy="soleil-2026" aria-label="Copy Wi-Fi password to clipboard">
+              <span class="copy-btn__label">Copy</span>
+            </button>
+          </article>
+
+          <!-- Breakfast -->
+          <article class="tile tile--breakfast">
+            <header class="tile__head">
+              <span class="tile__num">03</span>
+              <img class="tile__icon" src="./assets/images/icon-breakfast.svg" alt="" aria-hidden="true" />
+            </header>
+            <h3 class="tile__title">Breakfast</h3>
+            <p class="tile__sub">Served 8 - 10:30</p>
+            <p class="tile__emph">On the terrace</p>
+            <p class="tile__body">
+              Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
+            </p>
+          </article>
+        </section>
+        <!-- ===== Guest info row ends ===== -->
+
+        <footer class="attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+          Coded by <a href="#" target="_blank" rel="noopener">Your Name Here</a>.
+        </footer>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
