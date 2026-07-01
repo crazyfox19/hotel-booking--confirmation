@@ -12,7 +12,9 @@
   <body>
     <!-- ===== Mobile top bar (hidden on desktop) ===== -->
     <header class="topbar">
-      <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      <a href="home.html" class="topbar__link" aria-label="Maison Soleil — home">
+        <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      </a>
       <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
         <img src="./assets/images/icon-menu.svg" alt="" aria-hidden="true" />
       </button>
@@ -31,39 +33,41 @@
         <div class="sidebar__inner">
           <!-- Brand -->
           <div class="sidebar__brand">
-            <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+            <a href="home.html" class="sidebar__brand-link" aria-label="Maison Soleil — home">
+              <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+            </a>
           </div>
 
           <!-- Guest navigation -->
           <nav class="sidebar__nav" aria-label="Guest navigation">
             <ul class="nav">
               <li>
-                <a class="nav__link is-active" href="#" aria-current="page">
+                <a class="nav__link" href="home.html">
+                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
+                  <span>Home</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link is-active" href="index.html" aria-current="page">
                   <img class="nav__icon" src="./assets/images/icon-bed.svg" alt="" aria-hidden="true" />
                   <span>Your stay</span>
                   <span class="nav__badge">1</span>
                 </a>
               </li>
               <li>
-                <a class="nav__link" href="#">
-                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
-                  <span>The house</span>
-                </a>
-              </li>
-              <li>
-                <a class="nav__link" href="#">
+                <a class="nav__link" href="around-town.html">
                   <img class="nav__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
                   <span>Around town</span>
                 </a>
               </li>
               <li>
-                <a class="nav__link" href="#">
+                <a class="nav__link" href="breakfast.html">
                   <img class="nav__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
                   <span>Breakfast</span>
                 </a>
               </li>
               <li>
-                <a class="nav__link" href="#">
+                <a class="nav__link" href="messages.html">
                   <img class="nav__icon" src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
                   <span>Messages</span>
                 </a>
@@ -121,7 +125,7 @@
         </header>
 
         <!-- ===== Booking cards start ===== -->
-        <section class="cards" aria-label="Booking details">
+        <section class="cards" aria-label="Booking details — tap or hover to fan out the cards" role="button" tabindex="0" aria-pressed="false">
           <!-- Note from host card (overlaps the receipt) -->
           <article class="card card--note">
             <p class="card__eyebrow card__eyebrow--light">Welcome</p>
@@ -199,7 +203,7 @@
             </div>
           </article>
 
-          <p class="cards__hint">Hover the cards to fan them out</p>
+          <p class="cards__hint">Tap or hover to fan the cards out</p>
         </section>
         <!-- ===== Booking cards end ===== -->
 

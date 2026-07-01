@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Around town · Maison Soleil</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="home.html" class="topbar__link" aria-label="Maison Soleil — home">
+        <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      </a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <img src="./assets/images/icon-menu.svg" alt="" aria-hidden="true" />
+      </button>
+    </header>
+
+    <div class="backdrop" data-menu-close></div>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar">
+        <button class="icon-btn sidebar__close" type="button" data-menu-close aria-label="Close navigation menu">
+          <img src="./assets/images/icon-close.svg" alt="" aria-hidden="true" />
+        </button>
+
+        <div class="sidebar__inner">
+          <div class="sidebar__brand">
+            <a href="home.html" class="sidebar__brand-link" aria-label="Maison Soleil — home">
+              <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+            </a>
+          </div>
+
+          <nav class="sidebar__nav" aria-label="Guest navigation">
+            <ul class="nav">
+              <li>
+                <a class="nav__link" href="home.html">
+                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
+                  <span>Home</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="index.html">
+                  <img class="nav__icon" src="./assets/images/icon-bed.svg" alt="" aria-hidden="true" />
+                  <span>Your stay</span>
+                  <span class="nav__badge">1</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link is-active" href="around-town.html" aria-current="page">
+                  <img class="nav__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+                  <span>Around town</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="breakfast.html">
+                  <img class="nav__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
+                  <span>Breakfast</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="messages.html">
+                  <img class="nav__icon" src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+                  <span>Messages</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="weather" aria-label="Local weather">
+            <div class="weather__head">
+              <img class="weather__icon" src="./assets/images/icon-weather.svg" alt="" aria-hidden="true" />
+              <div class="weather__text">
+                <span class="weather__label">Today in Cassis</span>
+                <span class="weather__temp">27°</span>
+              </div>
+            </div>
+            <p class="weather__desc">Sunny · light breeze</p>
+          </section>
+
+          <div class="sidebar__art" aria-hidden="true">
+            <img src="./assets/images/illustration-sun.svg" alt="" />
+          </div>
+
+          <footer class="sidebar__foot">
+            <p class="sidebar__est">Est. 1987</p>
+            <p class="sidebar__addr">
+              <img src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+              <span>Maison Soleil · 12 Rue des Oliviers · Cassis</span>
+            </p>
+            <p class="sidebar__copy">© 2026 Maison Soleil</p>
+          </footer>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="page-head">
+          <p class="eyebrow">
+            <img src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+            Cassis &amp; the Calanques
+          </p>
+          <h1 class="page-head__title">Around town.</h1>
+          <p class="page-head__lead">
+            Everything below is walkable from the blue door — and if it isn't, Margaux will lend you a sun hat and
+            point you to the right bus. Distances are measured from Maison Soleil.
+          </p>
+        </div>
+
+        <!-- Beaches & Calanques -->
+        <section class="section">
+          <p class="eyebrow">Beaches &amp; the Calanques</p>
+          <h2 class="section__title">Turquoise water between white limestone.</h2>
+          <div class="grid grid--2">
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Calanque d'En-Vau</h3>
+                <span class="pill">35 min drive + hike</span>
+              </div>
+              <p class="spot__desc">The jewel of the massif — a narrow fjord with a pebble beach and startlingly blue water. Go early, take water, and walk the cliff path slowly.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Calanque de Port-Miou</h3>
+                <span class="pill">10 min walk</span>
+              </div>
+              <p class="spot__desc">The closest calanque — a drowned river valley lined with boats. An easy evening stroll with a swim spot at the end.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Plage de la Grande Mer</h3>
+                <span class="pill">6 min walk</span>
+              </div>
+              <p class="spot__desc">The town beach, right by the port. Shallow and calm — ideal for a late-afternoon dip before an aperitif.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Cap Canaille</h3>
+                <span class="pill">15 min drive</span>
+              </div>
+              <p class="spot__desc">One of Europe's highest sea cliffs. Drive the Corniche des Crêtes at golden hour — the view down to Cassis is the one on the postcards.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Eat & drink -->
+        <section class="section">
+          <p class="eyebrow">Eat &amp; drink</p>
+          <h2 class="section__title">Where Margaux sends her friends.</h2>
+          <div class="grid grid--2">
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Chez Madie</h3>
+                <span class="pill">8 min walk</span>
+              </div>
+              <p class="spot__desc">Bouillabaisse the old way, right on the quay. Book two days ahead and ask for a port-side table.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Le Chablé</h3>
+                <span class="pill">5 min walk</span>
+              </div>
+              <p class="spot__desc">A tiny natural-wine bar down a side street. Order the plate of local cheeses and whatever the owner just opened.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">La Maison</h3>
+                <span class="pill">7 min walk</span>
+              </div>
+              <p class="spot__desc">Modern Provençal cooking in a shaded courtyard. The tomato tart and the rosé are the whole point of summer.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Chez Poulette</h3>
+                <span class="pill">4 min walk</span>
+              </div>
+              <p class="spot__desc">No-fuss grilled fish and a genuinely good time. Show up hungry and let them bring what's fresh.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- See & do -->
+        <section class="section">
+          <p class="eyebrow">See &amp; do</p>
+          <h2 class="section__title">A morning boat, an afternoon wine.</h2>
+          <div class="grid grid--2">
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Boat tour of the Calanques</h3>
+                <span class="pill">From the port</span>
+              </div>
+              <p class="spot__desc">A 90-minute loop into three calanques by sea — the only way to truly see the scale of the cliffs. Take the 9:00 departure for calm water.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Château de Cassis</h3>
+                <span class="pill">12 min walk</span>
+              </div>
+              <p class="spot__desc">A clifftop vineyard and castle. Taste the white (Cassis whites are crisp, mineral, and made for the sea) and keep the view for last.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Friday market, Place Baragnon</h3>
+                <span class="pill">5 min walk</span>
+              </div>
+              <p class="spot__desc">Soap, olives, fabrics, and more figs than you can carry. Tuesdays and Fridays, before noon.</p>
+            </article>
+            <article class="spot">
+              <div class="spot__head">
+                <h3 class="spot__title">Sentier du Littoral</h3>
+                <span class="pill">Coastal path</span>
+              </div>
+              <p class="spot__desc">The seaside path from Port-Miou to the Presque'île. Flat, fragrant with pine, and the best free thing in town.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <blockquote class="quote">
+            “Don't try to do it all. Pick one swim, one long lunch, and one sunset — then come home for a pastis on the
+            terrace. That's a perfect day in Cassis.”
+            <cite class="quote__cite">— Margaux, your host</cite>
+          </blockquote>
+        </section>
+
+        <footer class="attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+          Coded by <a href="#" target="_blank" rel="noopener">Your Name Here</a>.
+        </footer>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

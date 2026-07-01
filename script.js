@@ -99,4 +99,62 @@
       URL.revokeObjectURL(url);
     });
   }
+  /* ---------- Card stack fan-out (touch + keyboard friendly) ---------- */
+  var cards = document.querySelector(".cards");
+  if (cards) {
+    function setPressed(state) {
+      cards.setAttribute("aria-pressed", state ? "true" : "false");
+    }
+    function toggleFan() {
+      var on = cards.classList.toggle("is-fanned");
+      setPressed(on);
+    }
+
+    // Keyboard activation (role="button")
+    cards.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        toggleFan();
+      }
+    });
+
+    // Touch devices have no hover — a tap toggles the fan state.
+    // Pointer devices keep the CSS :hover behaviour, so we only attach
+    // the tap handler where hover isn't available.
+    var canHover = window.matchMedia
+      ? window.matchMedia("(hover: hover) and (pointer: fine)").matches
+      : false;
+    if (!canHover) {
+      cards.addEventListener("click", toggleFan);
+    }
+  }
+
+  /* ---------- Messages compose (demo) ---------- */
+  var compose = document.querySelector(".compose");
+  if (compose) {
+    var composeInput = compose.querySelector(".compose__input");
+    var thread = document.querySelector(".thread");
+    compose.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var text = (composeInput && composeInput.value || "").trim();
+      if (!text || !thread) return;
+      var now = new Date();
+      var hh = String(now.getHours()).padStart(2, "0");
+      var mm = String(now.getMinutes()).padStart(2, "0");
+      var bubble = document.createElement("div");
+      bubble.className = "bubble bubble--guest";
+      var para = document.createElement("p");
+      para.className = "bubble__text";
+      para.textContent = text;
+      var time = document.createElement("span");
+      time.className = "bubble__time";
+      time.textContent = hh + ":" + mm;
+      bubble.appendChild(para);
+      bubble.appendChild(time);
+      thread.appendChild(bubble);
+      thread.scrollTop = thread.scrollHeight;
+      composeInput.value = "";
+      composeInput.focus();
+    });
+  }
 })();

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Messages · Maison Soleil</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="home.html" class="topbar__link" aria-label="Maison Soleil — home">
+        <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      </a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <img src="./assets/images/icon-menu.svg" alt="" aria-hidden="true" />
+      </button>
+    </header>
+
+    <div class="backdrop" data-menu-close></div>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar">
+        <button class="icon-btn sidebar__close" type="button" data-menu-close aria-label="Close navigation menu">
+          <img src="./assets/images/icon-close.svg" alt="" aria-hidden="true" />
+        </button>
+
+        <div class="sidebar__inner">
+          <div class="sidebar__brand">
+            <a href="home.html" class="sidebar__brand-link" aria-label="Maison Soleil — home">
+              <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+            </a>
+          </div>
+
+          <nav class="sidebar__nav" aria-label="Guest navigation">
+            <ul class="nav">
+              <li>
+                <a class="nav__link" href="home.html">
+                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
+                  <span>Home</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="index.html">
+                  <img class="nav__icon" src="./assets/images/icon-bed.svg" alt="" aria-hidden="true" />
+                  <span>Your stay</span>
+                  <span class="nav__badge">1</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="around-town.html">
+                  <img class="nav__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+                  <span>Around town</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="breakfast.html">
+                  <img class="nav__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
+                  <span>Breakfast</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link is-active" href="messages.html" aria-current="page">
+                  <img class="nav__icon" src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+                  <span>Messages</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="weather" aria-label="Local weather">
+            <div class="weather__head">
+              <img class="weather__icon" src="./assets/images/icon-weather.svg" alt="" aria-hidden="true" />
+              <div class="weather__text">
+                <span class="weather__label">Today in Cassis</span>
+                <span class="weather__temp">27°</span>
+              </div>
+            </div>
+            <p class="weather__desc">Sunny · light breeze</p>
+          </section>
+
+          <div class="sidebar__art" aria-hidden="true">
+            <img src="./assets/images/illustration-sun.svg" alt="" />
+          </div>
+
+          <footer class="sidebar__foot">
+            <p class="sidebar__est">Est. 1987</p>
+            <p class="sidebar__addr">
+              <img src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+              <span>Maison Soleil · 12 Rue des Oliviers · Cassis</span>
+            </p>
+            <p class="sidebar__copy">© 2026 Maison Soleil</p>
+          </footer>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="page-head">
+          <p class="eyebrow">
+            <img src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+            Conversation
+          </p>
+          <h1 class="page-head__title">Messages.</h1>
+          <p class="page-head__lead">
+            With Margaux, your host. She usually replies within the hour during the day — and the kettle's always on if
+            you'd rather talk in person.
+          </p>
+        </div>
+
+        <section class="section">
+          <div class="thread" aria-live="polite">
+            <div class="bubble bubble--host">
+              <p class="bubble__name">Margaux</p>
+              <p class="bubble__text">Bonjour Lucia! Counting down to the 25th. What time should I expect you on Saturday?</p>
+              <span class="bubble__time">Tue · 09:14</span>
+            </div>
+            <div class="bubble bubble--guest">
+              <p class="bubble__text">Hi Margaux! Our train gets in around 14:00, so closer to 15:00 if that's alright.</p>
+              <span class="bubble__time">Tue · 09:31</span>
+            </div>
+            <div class="bubble bubble--host">
+              <p class="bubble__name">Margaux</p>
+              <p class="bubble__text">Perfect — that's check-in time exactly. I'll have the kettle on and the terrace ready. Any dietary notes for breakfast?</p>
+              <span class="bubble__time">Tue · 09:36</span>
+            </div>
+            <div class="bubble bubble--guest">
+              <p class="bubble__text">One gluten-free option if possible? Otherwise we'll eat absolutely everything.</p>
+              <span class="bubble__time">Tue · 09:40</span>
+            </div>
+            <div class="bubble bubble--host">
+              <p class="bubble__name">Margaux</p>
+              <p class="bubble__text">Of course. I bake a chestnut-flour loaf — you'll love it. I'll leave a jar of the fig jam by your door too.</p>
+              <span class="bubble__time">Tue · 09:44</span>
+            </div>
+            <div class="bubble bubble--host">
+              <p class="bubble__name">Margaux</p>
+              <p class="bubble__text">One last thing: it's set to be 27° and sunny all week. Pack sunscreen, and maybe leave room in the suitcase for honey. ☀️</p>
+              <span class="bubble__time">Tue · 09:45</span>
+            </div>
+          </div>
+
+          <form class="compose">
+            <label class="visually-hidden" for="compose-input">Write a message</label>
+            <input
+              class="compose__input"
+              id="compose-input"
+              type="text"
+              placeholder="Write a reply to Margaux…"
+              autocomplete="off"
+            />
+            <button class="btn btn--solid" type="submit">Send</button>
+          </form>
+        </section>
+
+        <footer class="attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+          Coded by <a href="#" target="_blank" rel="noopener">Your Name Here</a>.
+        </footer>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Breakfast · Maison Soleil</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="home.html" class="topbar__link" aria-label="Maison Soleil — home">
+        <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      </a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <img src="./assets/images/icon-menu.svg" alt="" aria-hidden="true" />
+      </button>
+    </header>
+
+    <div class="backdrop" data-menu-close></div>
+
+    <div class="layout">
+      <aside class="sidebar" id="sidebar">
+        <button class="icon-btn sidebar__close" type="button" data-menu-close aria-label="Close navigation menu">
+          <img src="./assets/images/icon-close.svg" alt="" aria-hidden="true" />
+        </button>
+
+        <div class="sidebar__inner">
+          <div class="sidebar__brand">
+            <a href="home.html" class="sidebar__brand-link" aria-label="Maison Soleil — home">
+              <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+            </a>
+          </div>
+
+          <nav class="sidebar__nav" aria-label="Guest navigation">
+            <ul class="nav">
+              <li>
+                <a class="nav__link" href="home.html">
+                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
+                  <span>Home</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="index.html">
+                  <img class="nav__icon" src="./assets/images/icon-bed.svg" alt="" aria-hidden="true" />
+                  <span>Your stay</span>
+                  <span class="nav__badge">1</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="around-town.html">
+                  <img class="nav__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+                  <span>Around town</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link is-active" href="breakfast.html" aria-current="page">
+                  <img class="nav__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
+                  <span>Breakfast</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="messages.html">
+                  <img class="nav__icon" src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+                  <span>Messages</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="weather" aria-label="Local weather">
+            <div class="weather__head">
+              <img class="weather__icon" src="./assets/images/icon-weather.svg" alt="" aria-hidden="true" />
+              <div class="weather__text">
+                <span class="weather__label">Today in Cassis</span>
+                <span class="weather__temp">27°</span>
+              </div>
+            </div>
+            <p class="weather__desc">Sunny · light breeze</p>
+          </section>
+
+          <div class="sidebar__art" aria-hidden="true">
+            <img src="./assets/images/illustration-sun.svg" alt="" />
+          </div>
+
+          <footer class="sidebar__foot">
+            <p class="sidebar__est">Est. 1987</p>
+            <p class="sidebar__addr">
+              <img src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+              <span>Maison Soleil · 12 Rue des Oliviers · Cassis</span>
+            </p>
+            <p class="sidebar__copy">© 2026 Maison Soleil</p>
+          </footer>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="page-head">
+          <p class="eyebrow">
+            <img src="./assets/images/icon-sparkle.svg" alt="" aria-hidden="true" />
+            Served 8:00 – 10:30 · on the terrace
+          </p>
+          <h1 class="page-head__title">Breakfast.</h1>
+          <p class="page-head__lead">
+            Included in your stay, laid out each morning under the olive tree. Everything comes from within a morning's
+            drive — the bakery two streets away, the garden out back, and Margaux's friend who keeps the bees.
+          </p>
+        </div>
+
+        <!-- Signature callout -->
+        <section class="section">
+          <article class="callout">
+            <span class="callout__tag">From the garden</span>
+            <h2 class="callout__title">Margaux's figs</h2>
+            <p class="callout__text">
+              The fig tree by the wall is older than the guesthouse. In season, the figs come straight from the branch
+              to the table, split open, with a drizzle of last summer's honey. It's the reason some guests rebook a
+              whole year ahead.
+            </p>
+          </article>
+        </section>
+
+        <!-- Menu -->
+        <section class="section">
+          <p class="eyebrow">The table</p>
+          <h2 class="section__title">A small, daily menu.</h2>
+
+          <div class="menu">
+            <div class="menu__group">
+              <h3 class="menu__group-title">From the garden</h3>
+              <div class="menu__item">
+                <span class="menu__name">Fresh figs</span>
+                <span class="menu__note">when in season</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Heirloom tomatoes &amp; basil</span>
+                <span class="menu__note">olive oil, fleur de sel</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Seasonal fruit</span>
+                <span class="menu__note">whatever's ripe</span>
+              </div>
+            </div>
+
+            <div class="menu__group">
+              <h3 class="menu__group-title">From the bakery</h3>
+              <div class="menu__item">
+                <span class="menu__name">Pain au levain</span>
+                <span class="menu__note">round the corner, before 7</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Croissants &amp; pain au chocolat</span>
+                <span class="menu__note">butter, twice-folded</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Brioche</span>
+                <span class="menu__note">Sunday only</span>
+              </div>
+            </div>
+
+            <div class="menu__group">
+              <h3 class="menu__group-title">From the hive</h3>
+              <div class="menu__item">
+                <span class="menu__name">Marseille honey</span>
+                <span class="menu__note">wildflower, slightly bitter</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Fig &amp; lavender jam</span>
+                <span class="menu__note">made in the kitchen each August</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Fresh butter</span>
+                <span class="menu__note">from the market</span>
+              </div>
+            </div>
+
+            <div class="menu__group">
+              <h3 class="menu__group-title">To drink</h3>
+              <div class="menu__item">
+                <span class="menu__name">Espresso &amp; café au lait</span>
+                <span class="menu__note">beans from the roaster by the port</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Fresh orange juice</span>
+                <span class="menu__note">squeezed to order</span>
+              </div>
+              <div class="menu__item">
+                <span class="menu__name">Fresh mint tea</span>
+                <span class="menu__note">a handful of leaves, steeped long</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Dietary -->
+        <section class="section">
+          <p class="eyebrow">Dietary notes</p>
+          <h2 class="section__title">Tell us the night before.</h2>
+          <p class="page-head__lead">
+            Gluten-free? Margaux bakes a chestnut-flour loaf — give her a note the evening before and it'll be warm at
+            your table by 8. Vegetarian, vegan, or an allergy? Same rule: a quick message and it's handled.
+          </p>
+          <a class="link-btn" href="messages.html">Send Margaux a note</a>
+        </section>
+
+        <footer class="attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+          Coded by <a href="#" target="_blank" rel="noopener">Your Name Here</a>.
+        </footer>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Maison Soleil · A guesthouse in Cassis</title>
+  </head>
+  <body>
+    <!-- ===== Mobile top bar ===== -->
+    <header class="topbar">
+      <a href="home.html" class="topbar__link" aria-label="Maison Soleil — home">
+        <img src="./assets/images/logo.svg" alt="Maison Soleil" class="topbar__logo" />
+      </a>
+      <button class="icon-btn menu-btn" type="button" data-menu-open aria-label="Open navigation menu" aria-expanded="false" aria-controls="sidebar">
+        <img src="./assets/images/icon-menu.svg" alt="" aria-hidden="true" />
+      </button>
+    </header>
+
+    <div class="backdrop" data-menu-close></div>
+
+    <div class="layout">
+      <!-- ===== Sidebar ===== -->
+      <aside class="sidebar" id="sidebar">
+        <button class="icon-btn sidebar__close" type="button" data-menu-close aria-label="Close navigation menu">
+          <img src="./assets/images/icon-close.svg" alt="" aria-hidden="true" />
+        </button>
+
+        <div class="sidebar__inner">
+          <div class="sidebar__brand">
+            <a href="home.html" class="sidebar__brand-link" aria-label="Maison Soleil — home">
+              <img src="./assets/images/logo.svg" alt="Maison Soleil" class="sidebar__logo" />
+            </a>
+          </div>
+
+          <nav class="sidebar__nav" aria-label="Guest navigation">
+            <ul class="nav">
+              <li>
+                <a class="nav__link is-active" href="home.html" aria-current="page">
+                  <img class="nav__icon" src="./assets/images/icon-house.svg" alt="" aria-hidden="true" />
+                  <span>Home</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="index.html">
+                  <img class="nav__icon" src="./assets/images/icon-bed.svg" alt="" aria-hidden="true" />
+                  <span>Your stay</span>
+                  <span class="nav__badge">1</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="around-town.html">
+                  <img class="nav__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+                  <span>Around town</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="breakfast.html">
+                  <img class="nav__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
+                  <span>Breakfast</span>
+                </a>
+              </li>
+              <li>
+                <a class="nav__link" href="messages.html">
+                  <img class="nav__icon" src="./assets/images/icon-mail.svg" alt="" aria-hidden="true" />
+                  <span>Messages</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+
+          <section class="weather" aria-label="Local weather">
+            <div class="weather__head">
+              <img class="weather__icon" src="./assets/images/icon-weather.svg" alt="" aria-hidden="true" />
+              <div class="weather__text">
+                <span class="weather__label">Today in Cassis</span>
+                <span class="weather__temp">27°</span>
+              </div>
+            </div>
+            <p class="weather__desc">Sunny · light breeze</p>
+          </section>
+
+          <div class="sidebar__art" aria-hidden="true">
+            <img src="./assets/images/illustration-sun.svg" alt="" />
+          </div>
+
+          <footer class="sidebar__foot">
+            <p class="sidebar__est">Est. 1987</p>
+            <p class="sidebar__addr">
+              <img src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+              <span>Maison Soleil · 12 Rue des Oliviers · Cassis</span>
+            </p>
+            <p class="sidebar__copy">© 2026 Maison Soleil</p>
+          </footer>
+        </div>
+      </aside>
+
+      <!-- ===== Main ===== -->
+      <main class="main">
+        <section class="hero">
+          <p class="eyebrow">
+            <img src="./assets/images/icon-sparkle.svg" alt="" aria-hidden="true" />
+            Maison Soleil · Cassis
+          </p>
+          <h1 class="hero__title">A sun-soaked welcome above the old port.</h1>
+          <p class="hero__lead">
+            A five-room guesthouse on a quiet olive-lined street, run by Margaux since 1987. Open shutters, cold
+            lemonade on the terrace, and a cat named Poivre who pretends not to notice you.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="index.html">View your stay</a>
+            <a class="btn btn--ghost" href="breakfast.html">Explore breakfast</a>
+          </div>
+          <div class="hero__art" aria-hidden="true">
+            <img src="./assets/images/illustration-sun.svg" alt="" />
+          </div>
+        </section>
+
+        <!-- Rooms -->
+        <section class="section">
+          <p class="eyebrow">The rooms</p>
+          <h2 class="section__title">Five rooms, each named for something that grows nearby.</h2>
+          <div class="grid grid--2">
+            <article class="room room--garrigue">
+              <span class="room__tag">Your room</span>
+              <h3 class="room__name">La Garrigue</h3>
+              <p class="room__desc">Top floor · queen bed · sea breeze through the shutters · sleeps 2</p>
+            </article>
+            <article class="room room--pin">
+              <span class="room__tag">Garden side</span>
+              <h3 class="room__name">Le Pin</h3>
+              <p class="room__desc">Ground floor · opens onto the terrace · under the shade of an old pine</p>
+            </article>
+            <article class="room room--lavande">
+              <span class="room__tag">West-facing</span>
+              <h3 class="room__name">La Lavande</h3>
+              <p class="room__desc">Sleeps 2 · sunset light · lavender by the window in summer</p>
+            </article>
+            <article class="room room--port">
+              <span class="room__tag">Port view</span>
+              <h3 class="room__name">Le Port</h3>
+              <p class="room__desc">Balcony · two single beds · the morning fishing boats in view</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Why stay -->
+        <section class="section">
+          <p class="eyebrow">Why guests stay</p>
+          <h2 class="section__title">Small things, done with care.</h2>
+          <div class="features">
+            <article class="feature">
+              <img class="feature__icon" src="./assets/images/icon-breakfast-outline.svg" alt="" aria-hidden="true" />
+              <h3 class="feature__title">Terrace breakfast</h3>
+              <p class="feature__desc">Figs from the garden, Marseille honey, pain au levain — served 8 to 10:30.</p>
+            </article>
+            <article class="feature">
+              <img class="feature__icon" src="./assets/images/icon-sun.svg" alt="" aria-hidden="true" />
+              <h3 class="feature__title">The garden</h3>
+              <p class="feature__desc">A shaded courtyard with olive trees, a hammock, and Poivre the cat.</p>
+            </article>
+            <article class="feature">
+              <img class="feature__icon" src="./assets/images/icon-pin.svg" alt="" aria-hidden="true" />
+              <h3 class="feature__title">Two minutes to the port</h3>
+              <p class="feature__desc">Walk down to the boats, the cafés, and the evening pastis crowd.</p>
+            </article>
+            <article class="feature">
+              <img class="feature__icon" src="./assets/images/icon-key.svg" alt="" aria-hidden="true" />
+              <h3 class="feature__title">A real key</h3>
+              <p class="feature__desc">A brass key, a blue door, and a host who learns your name by the second morning.</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Quote -->
+        <section class="section">
+          <blockquote class="quote">
+            “We came for a weekend and somehow left three weeks later — tanned, full of figs, and carrying a jar of
+            Margaux's honey home to Paris.”
+            <cite class="quote__cite">— Étienne &amp; Nora, Paris</cite>
+          </blockquote>
+        </section>
+
+        <!-- Around town teaser -->
+        <section class="section">
+          <p class="eyebrow">Beyond the door</p>
+          <h2 class="section__title">Calanques, cold rosé, and the Friday market.</h2>
+          <p class="page-head__lead">
+            Cassis fits in a pocket but opens onto some of the Mediterranean's most dramatic coastline. Margaux has
+            walked every path and eaten at every table — she'll point you to the right ones.
+          </p>
+          <a class="link-btn" href="around-town.html">See Margaux's recommendations</a>
+        </section>
+
+        <footer class="attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+          Coded by <a href="#" target="_blank" rel="noopener">Your Name Here</a>.
+        </footer>
+      </main>
+    </div>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
